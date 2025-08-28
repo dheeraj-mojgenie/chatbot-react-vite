@@ -789,7 +789,7 @@ function TestFlows() {
             newEdge = {
               id: 'incoming-call',
               source: 'incomingCall',
-              sourceHandle: 'incomingCall',
+              sourceHandle: 'incoming-call:source:incomingCall',
               target: newNode?.id,
               targetHandle: `${data?.type}:target:${newNode?.id}`,
               targetType: data?.type,
@@ -1460,6 +1460,11 @@ function TestFlows() {
         setFlowNodes(updates.actions);
         setEdges(updates.connections);
         setFlowEdges(updates.connections);
+      } else {
+        setNodes(initialNodes);
+        setFlowNodes(initialNodes);
+        setEdges(initialEdges?.map((e) => ({ ...e, hovered: false })));
+        setFlowEdges(initialEdges?.map((e) => ({ ...e, hovered: false })));
       }
 
       if (!reactFlowInstance || !containerRef?.current) {

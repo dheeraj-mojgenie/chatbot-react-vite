@@ -19,3 +19,8 @@
 .dropdown-menu > :not(caption) > * > * {
   background-color: transparent;
 }
+
+.modal{
+  --bs-modal-bg:white !important;
+}
+

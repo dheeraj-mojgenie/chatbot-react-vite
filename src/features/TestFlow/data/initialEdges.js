@@ -4,8 +4,9 @@ const initialEdges = [
   {
     id: 'incoming-call',
     source: 'incomingCall',
-    sourceHandle: 'incomingCall',
+    sourceHandle: 'incoming-call:source:incomingCall',
     target: 'node-2',
+    targetHandle: 'start:target:node-2',
     type: 'smoothstep',
     style: {
       type: edgeAttributes.type,

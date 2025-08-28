@@ -10,6 +10,7 @@ function Start() {
       <Handle
         type="target"
         position={Position.Left}
+        id="start:target:node-2"
         style={{
           right: '-8px',
           top: '28%',
