@@ -1,0 +1,38 @@
+.astro-body {
+    background-color: hsl(258, 7%, 10%);
+    color: hsl(258, 7%, 80%);
+    font-family: monospace;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.astro-h1 {
+    font-weight: 800;
+    margin-top: 1rem;
+    margin-bottom: 0;
+}
+
+.astro-pre {
+    font-size: 1.2em;
+    margin-top: 0;
+    max-width: 60em;
+}
+
+
+.center {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+}
+
+.statusCode {
+    color: #ff5d01;
+}
+
+.astro {
+    height: 120px;
+    width: 120px;
+}

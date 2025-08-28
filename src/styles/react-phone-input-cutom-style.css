@@ -1,0 +1,13 @@
+.react-tel-input {
+    width: 100px;
+}
+
+.react-tel-input-custom {
+    border: none !important;
+}
+
+.react-tel-input .selected-flag:focus:before,
+.react-tel-input .selected-flag.open:before {
+    border-color: transparent;
+    box-shadow: none;
+}
