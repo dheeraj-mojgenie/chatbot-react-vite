@@ -1,0 +1,21 @@
+// Fix for Bootstrap background variable issue
+// Override the problematic --bs-table-bg ,--bs-dropdown-bg variable
+
+.table {
+  --bs-table-bg: transparent !important;
+  background-color: white !important;
+}
+
+// Ensure table rows have proper background
+.table > :not(caption) > * > * {
+  background-color: transparent;
+}
+
+.dropdown-menu {
+  --bs-dropdown-bg:transparent !important;
+  background-color: white !important;
+}
+
+.dropdown-menu > :not(caption) > * > * {
+  background-color: transparent;
+}

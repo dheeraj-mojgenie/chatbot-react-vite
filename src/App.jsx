@@ -367,8 +367,8 @@ function App() {
         setIsSignedOut(true);
       });
     }
-    if (isSignedOut === false && idleSessionTimeout) {
-    }
+    // if (isSignedOut === false && idleSessionTimeout) {
+    // }
     return null;
   };
 

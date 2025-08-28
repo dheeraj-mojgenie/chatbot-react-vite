@@ -24,6 +24,7 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 
 // 2. Vendors
 @import "bootstrap/scss/bootstrap.scss";
+@import 'components/bootstrap-background-variable-issue-fixing';
 
 // 3. Base stuff
 @import "base/base";
@@ -80,7 +81,6 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 @import 'components/greetifyModal';
 @import 'components/connectModal';
 @import 'components/emailModal';
-@import 'components/table-fix';
 @import 'pages/chat-widget//chat-widget';
 @import 'pages/call-flows/responsive';
 @import 'pages/login/home';
