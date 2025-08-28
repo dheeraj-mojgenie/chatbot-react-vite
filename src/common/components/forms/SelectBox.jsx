@@ -12,8 +12,7 @@ function Select({ label, onChange, id, options = [], selectedValue, name, style,
         id={id}
         disabled={disabled}
         value={selectedValue !== undefined ? selectedValue : 'select'}
-        onChange={onChange}
-        // onChange={(event) => event.target.value}
+        onChange={onChange || (() => {})}
         style={style}
       >
         <option value="select">Select</option>
